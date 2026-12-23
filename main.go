@@ -4,5 +4,6 @@ func main() {
 	// belajarVariabel()
 	// operatorAritmatika()
 	// controlFlow()
-	looping()
+	// looping()
+	array()
 }

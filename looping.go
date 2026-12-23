@@ -103,10 +103,10 @@ func looping() {
 			fmt.Println()
 		}
 
-		fmt.Println("Transaksi", transactionNumber + 1)
+		fmt.Println("Transaksi", transactionNumber+1)
 
 		for productIndex, product := range products {
-			fmt.Println(productIndex + 1, product)
+			fmt.Println(productIndex+1, product)
 		}
 	}
 }
