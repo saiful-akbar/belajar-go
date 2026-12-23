@@ -20,14 +20,14 @@ package main
 
 import "fmt"
 
-func belajarVariabel()  {
+func belajarVariabel() {
 	const appName string = "POS System"
 
 	customer, invoice, totalProducts, paymentStatus := "Saiful", "INV2612-00001", 3, true
-	
+
 	var grandTotal float64 = 450000
 	var discount float64 = 50000
-	
+
 	netTotal := grandTotal - discount
 
 	paymentStatus = false

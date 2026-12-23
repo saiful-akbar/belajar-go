@@ -3,5 +3,6 @@ package main
 func main() {
 	// belajarVariabel()
 	// operatorAritmatika()
-	controlFlow()
+	// controlFlow()
+	looping()
 }
