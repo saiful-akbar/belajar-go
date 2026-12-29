@@ -18,15 +18,15 @@ Bagian ini merupakan ringkasan posisi belajar saat ini. Perbarui setiap kali men
 
 ## 0.1. Status Pembelajaran Saat Ini
 
-| Informasi           | Status                                      |
-| ------------------- | ------------------------------------------- |
-| Fase aktif          | Fase 2 - Go Language Fundamentals           |
-| Materi aktif        | 2.5 - Arrays, Slices & Maps                 |
-| Submateri aktif     | 6.2.3 - Mengakses dan Mengubah Elemen Slice |
-| Status              | SEDANG DIPELAJARI                           |
-| Materi berikutnya   | 6.2.4 - Menghapus Elemen Slice              |
-| Project aktif       | Inventory Management CLI                    |
-| Bahasa pembelajaran | Go                                          |
+| Informasi           | Status                                        |
+| ------------------- | --------------------------------------------- |
+| Fase aktif          | Fase 2 - Go Language Fundamentals             |
+| Materi aktif        | 2.5 - Arrays, Slices & Maps                   |
+| Submateri aktif     | 2.5.2.3 - Mengakses dan Mengubah Elemen Slice |
+| Status              | SEDANG DIPELAJARI                             |
+| Materi berikutnya   | 2.5.2.4 - Menghapus Elemen Slice              |
+| Project aktif       | Inventory Management CLI                      |
+| Bahasa pembelajaran | Go                                            |
 
 ## 0.2. Progres Fase
 
