@@ -5,5 +5,7 @@ func main() {
 	// operatorAritmatika()
 	// controlFlow()
 	// looping()
-	array()
+	// array()
+	// slices()
+	sliceAppend()
 }

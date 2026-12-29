@@ -1,14 +1,49 @@
-# Belajar Pemrograman GO
+# Belajar Pemrograman Go
 
 # ROADMAP BELAJAR GO (GOLANG)
 
-## Dari Pemula hingga Mahir — Go Backend & Fullstack Engineering
+**Dari Pemula hingga Mahir — Go Backend & Fullstack Engineering**
 
 **Target:** Beginner → Intermediate → Advanced → Production-Ready  
 **Durasi:** 12 Bulan  
 **Alokasi waktu:** 7–10 jam per minggu  
-**Bahasa:** Go (Golang)  
+**Bahasa:** Go  
 **Fokus:** Backend Engineering, Fullstack Development, Software Architecture, dan Production Engineering.
+
+---
+
+# 0. Dashboard Progres Belajar
+
+Bagian ini merupakan ringkasan posisi belajar saat ini. Perbarui setiap kali menyelesaikan satu materi.
+
+## 0.1. Status Pembelajaran Saat Ini
+
+| Informasi           | Status                                      |
+| ------------------- | ------------------------------------------- |
+| Fase aktif          | Fase 2 — Go Language Fundamentals           |
+| Materi aktif        | 2.5 — Arrays, Slices & Maps                 |
+| Submateri aktif     | 6.2.3 — Mengakses dan Mengubah Elemen Slice |
+| Status              | SEDANG DIPELAJARI                           |
+| Materi berikutnya   | 6.2.4 — Menghapus Elemen Slice              |
+| Project aktif       | Inventory Management CLI                    |
+| Bahasa pembelajaran | Go                                          |
+
+## 0.2. Progres Fase
+
+| Fase | Materi                                    | Status            |
+| ---- | ----------------------------------------- | ----------------- |
+| 1    | Programming Fundamentals & Go Environment | BELUM DIMULAI     |
+| 2    | Go Language Fundamentals                  | SEDANG DIPELAJARI |
+| 3    | Intermediate Go                           | BELUM DIMULAI     |
+| 4    | Advanced Go & Concurrency                 | BELUM DIMULAI     |
+| 5    | Software Engineering & Architecture       | BELUM DIMULAI     |
+| 6    | Database Engineering                      | BELUM DIMULAI     |
+| 7    | Backend Development & REST API            | BELUM DIMULAI     |
+| 8    | Advanced Backend Engineering              | BELUM DIMULAI     |
+| 9    | Testing & Quality Engineering             | BELUM DIMULAI     |
+| 10   | DevOps & Production Deployment            | BELUM DIMULAI     |
+| 11   | Fullstack Integration                     | BELUM DIMULAI     |
+| 12   | Advanced Projects & Professional Skills   | BELUM DIMULAI     |
 
 ---
 
@@ -26,7 +61,9 @@ Setelah menyelesaikan roadmap ini, target kemampuan yang ingin dicapai adalah:
 8. Mampu melakukan unit testing, integration testing, dan performance testing.
 9. Mampu melakukan deployment aplikasi Go ke production.
 10. Mampu mengintegrasikan Go dengan React dan Flutter.
-11. Mampu menggunakan framework Go, termasuk Laravel Go, tanpa kehilangan pemahaman terhadap Go fundamental.
+11. Mampu menggunakan framework Go tanpa kehilangan pemahaman terhadap Go fundamental.
+
+---
 
 # 2. Gambaran Roadmap
 
@@ -55,8 +92,6 @@ Total: sekitar 52 minggu.
 
 ## 1.1. Mengenal Go
 
-Pelajari:
-
 - Sejarah dan tujuan pengembangan Go.
 - Karakteristik Go.
 - Compiled language.
@@ -69,8 +104,6 @@ Pelajari:
 
 ## 1.2. Development Environment
 
-Persiapkan:
-
 - Go SDK.
 - Visual Studio Code atau GoLand.
 - Go extension.
@@ -79,7 +112,7 @@ Persiapkan:
 - Debugger.
 - Go Playground.
 
-Pelajari perintah dasar:
+Perintah dasar:
 
 ```bash
 go version
@@ -95,8 +128,6 @@ go vet
 
 ## 1.3. Go Modules
 
-Pelajari:
-
 - Go workspace.
 - Go modules.
 - `go.mod`.
@@ -105,32 +136,7 @@ Pelajari:
 - Import packages.
 - External dependencies.
 
-Praktik:
-
-```bash
-mkdir belajar-go
-cd belajar-go
-
-go mod init example.com/belajar-go
-
-go run .
-```
-
 ## 1.4. Program Pertama
-
-Pelajari struktur program Go:
-
-```go
-package main
-
-import "fmt"
-
-func main() {
-    fmt.Println("Hello, Go!")
-}
-```
-
-Pahami:
 
 - Package declaration.
 - Import.
@@ -142,21 +148,13 @@ Pahami:
 
 ### Project Fase 1
 
-Buat aplikasi CLI sederhana:
+Aplikasi CLI sederhana:
 
 - Hello World.
 - Kalkulator.
 - Konversi mata uang.
 - Konversi temperatur.
-- Program menghitung luas bangun datar.
-
-**Target kelulusan:**
-
-- [ ] Dapat menginstal dan mengonfigurasi Go.
-- [ ] Memahami cara menjalankan program Go.
-- [ ] Memahami Go Modules.
-- [ ] Dapat membuat program CLI sederhana.
-- [ ] Memahami perbedaan proses compile dan run.
+- Menghitung luas bangun datar.
 
 ---
 
@@ -164,11 +162,7 @@ Buat aplikasi CLI sederhana:
 
 **Durasi: Minggu 3–6**
 
-Fase ini merupakan fondasi utama. Jangan terburu-buru masuk ke framework.
-
 ## 2.1. Variables & Constants
-
-Pelajari:
 
 - Variable declaration.
 - Short variable declaration.
@@ -178,26 +172,7 @@ Pelajari:
 - Multiple variable declaration.
 - Scope.
 
-Contoh:
-
-```go
-package main
-
-import "fmt"
-
-func main() {
-    var name string = "Saiful"
-    age := 30
-
-    const version = "1.0.0"
-
-    fmt.Println(name, age, version)
-}
-```
-
 ## 2.2. Data Types
-
-Pelajari:
 
 - Boolean.
 - String.
@@ -208,13 +183,8 @@ Pelajari:
 - Byte.
 - Rune.
 - Type conversion.
-- Type assertion.
-
-Pahami perbedaan `byte` dan `rune`, terutama ketika bekerja dengan teks Unicode.
 
 ## 2.3. Operators
-
-Pelajari:
 
 - Arithmetic operators.
 - Comparison operators.
@@ -225,8 +195,6 @@ Pelajari:
 
 ## 2.4. Control Structures
 
-Pelajari:
-
 - `if`.
 - `else`.
 - `switch`.
@@ -234,44 +202,126 @@ Pelajari:
 - `range`.
 - `break`.
 - `continue`.
-- `goto` (cukup memahami penggunaannya).
-
-Perhatikan bahwa Go menggunakan `for` sebagai struktur perulangan utama.
+- `goto` — cukup memahami penggunaannya.
 
 ## 2.5. Arrays, Slices & Maps
 
-Pelajari secara mendalam:
+### 2.5.1. Arrays
 
-**Arrays**
-
-- Fixed length.
 - Array declaration.
+- Array initialization.
+- Fixed length.
+- Mengakses elemen Array.
+- Mengubah elemen Array.
 - Array iteration.
 - Array comparison.
+- Perbedaan Array dan Slice.
 
-**Slices**
+### 2.5.2. Slices
+
+**A. Dasar-dasar Slice**
 
 - Slice declaration.
-- Length dan capacity.
-- Append.
-- Copy.
-- Slicing.
-- Nil slice.
-- Slice backing array.
-- Memory behavior.
+- Slice initialization.
+- Nil Slice.
+- Empty Slice.
+- `make()`.
+- `len()`.
+- `cap()`.
+- Perbedaan Array dan Slice.
+- Slice descriptor.
+- Underlying array.
 
-**Maps**
+**B. Menambahkan Elemen dengan `append()`**
+
+- Basic `append()`.
+- Menambahkan satu elemen.
+- Menambahkan beberapa elemen.
+- Menggabungkan dua Slice menggunakan `...`.
+- Return value dari `append()`.
+- Hubungan `append()`, `len()`, dan `cap()`.
+- Capacity growth.
+- Underlying array allocation.
+- Slice aliasing.
+
+**C. Mengakses dan Mengubah Elemen Slice**
+
+- Mengakses elemen menggunakan index.
+- Mengubah nilai elemen.
+- Mengakses elemen pertama.
+- Mengakses elemen terakhir.
+- Iterasi menggunakan `for`.
+- Iterasi menggunakan `range`.
+- Index dan `len()`.
+- Memahami `index out of range`.
+
+**D. Menghapus Elemen Slice**
+
+- Menghapus elemen berdasarkan index.
+- Menggabungkan bagian Slice.
+- Menghapus elemen pertama.
+- Menghapus elemen terakhir.
+- Memahami perubahan length.
+- Memahami efek terhadap underlying array.
+
+**E. Menyalin Slice dengan `copy()`**
+
+- Fungsi `copy()`.
+- Menyalin Slice.
+- Perbedaan assignment dan `copy()`.
+- Memahami independensi data.
+- Shallow copy.
+
+**F. Slice Expression**
+
+- `slice[low:high]`.
+- Menentukan batas index.
+- Mengambil sebagian elemen.
+- Full slice expression.
+- Berbagi underlying array.
+- Pengaruh perubahan elemen terhadap Slice lain.
+
+**G. Praktik Slice — POS & Inventory**
+
+- Daftar produk.
+- Daftar harga.
+- Menambahkan produk.
+- Mengubah harga produk.
+- Menghapus produk.
+- Menyalin daftar produk.
+- Mengambil sebagian daftar produk.
+
+### 2.5.3. Maps
 
 - Map declaration.
+- Map initialization.
+- `make()`.
 - Insert dan update.
+- Mengakses nilai berdasarkan key.
+- Memeriksa keberadaan key.
 - Delete.
-- Lookup.
 - Map iteration.
 - Zero-value behavior.
+- Nil Map.
+- Map dan Slice.
+- Penggunaan Map untuk lookup.
+
+### Project Materi 2.5
+
+Buat aplikasi Inventory Management CLI menggunakan Array, Slice, dan Map tanpa database.
+
+Fitur:
+
+- Tambah produk.
+- Edit produk.
+- Hapus produk.
+- Cari produk.
+- Daftar produk.
+- Kategori produk.
+- Perhitungan stok.
+- Perhitungan nilai persediaan.
 
 ## 2.6. Functions
-
-Pelajari:
 
 - Function declaration.
 - Parameters.
@@ -284,21 +334,7 @@ Pelajari:
 - Recursive functions.
 - First-class functions.
 
-Contoh:
-
-```go
-func calculate(a, b float64) (float64, error) {
-    if b == 0 {
-        return 0, errors.New("division by zero")
-    }
-
-    return a / b, nil
-}
-```
-
 ## 2.7. Structs & Methods
-
-Pelajari:
 
 - Struct declaration.
 - Struct fields.
@@ -312,8 +348,6 @@ Pelajari:
 
 ## 2.8. Pointers
 
-Pelajari:
-
 - Memory address.
 - Pointer declaration.
 - Address operator `&`.
@@ -322,11 +356,7 @@ Pelajari:
 - Pointer receivers.
 - Pointer semantics.
 
-Pahami perbedaan pointer di Go dengan reference dan object handling di PHP.
-
 ## 2.9. Error Handling
-
-Pelajari:
 
 - Error interface.
 - `errors.New`.
@@ -337,11 +367,7 @@ Pelajari:
 - Custom errors.
 - Error propagation.
 
-Go tidak menggunakan exception handling seperti PHP. Pola utamanya adalah mengembalikan error secara eksplisit.
-
 ## 2.10. Defer, Panic & Recover
-
-Pelajari:
 
 - `defer`.
 - Execution order.
@@ -352,30 +378,7 @@ Pelajari:
 
 ### Project Fase 2
 
-Buat aplikasi CLI **Inventory Management**.
-
-Fitur:
-
-- Tambah produk.
-- Edit produk.
-- Hapus produk.
-- Cari produk.
-- Daftar produk.
-- Kategori produk.
-- Perhitungan stok.
-- Perhitungan nilai persediaan.
-
-Gunakan slice dan map terlebih dahulu tanpa database.
-
-**Target kelulusan:**
-
-- [ ] Memahami tipe data Go.
-- [ ] Mampu menggunakan struct dan methods.
-- [ ] Memahami pointers.
-- [ ] Mampu menggunakan slices dan maps.
-- [ ] Mampu membuat fungsi dengan multiple return values.
-- [ ] Memahami explicit error handling.
-- [ ] Mampu membuat aplikasi CLI sederhana.
+Aplikasi CLI Inventory Management dengan penyimpanan sementara menggunakan Slice dan Map.
 
 ---
 
@@ -385,10 +388,8 @@ Gunakan slice dan map terlebih dahulu tanpa database.
 
 ## 3.1. Interfaces
 
-Pelajari:
-
 - Interface declaration.
-- Implicit interface implementation.
+- Implicit implementation.
 - Interface composition.
 - Empty interface (`any`).
 - Type assertion.
@@ -397,20 +398,7 @@ Pelajari:
 - Nil interface pitfalls.
 - Interface design principles.
 
-Contoh:
-
-```go
-type ProductRepository interface {
-    FindByID(id string) (*Product, error)
-    Create(product *Product) error
-}
-```
-
-Pahami bagaimana interface digunakan untuk abstraction dan dependency inversion.
-
 ## 3.2. Generics
-
-Pelajari:
 
 - Type parameters.
 - Type constraints.
@@ -420,25 +408,7 @@ Pelajari:
 - Type sets.
 - Generic interfaces.
 
-Contoh:
-
-```go
-func Contains[T comparable](items []T, target T) bool {
-    for _, item := range items {
-        if item == target {
-            return true
-        }
-    }
-
-    return false
-}
-```
-
-Pelajari kapan generics berguna dan kapan interface biasa lebih sederhana.
-
 ## 3.3. Packages
-
-Pelajari:
 
 - Package organization.
 - Package naming.
@@ -446,12 +416,12 @@ Pelajari:
 - Internal packages.
 - Visibility.
 - Initialization.
-- Package dependency management.
-- Avoiding cyclic dependencies.
+- Dependency management.
+- Menghindari cyclic dependencies.
 
 ## 3.4. Standard Library
 
-Kenali package penting berikut:
+Kenali package penting:
 
 | Package         | Kegunaan                |
 | --------------- | ----------------------- |
@@ -474,12 +444,7 @@ Kenali package penting berikut:
 
 ## 3.5. File Handling
 
-Pelajari:
-
-- Create files.
-- Read files.
-- Write files.
-- Delete files.
+- Create, read, write, dan delete files.
 - Directory handling.
 - File permissions.
 - Buffered reading.
@@ -487,8 +452,6 @@ Pelajari:
 - JSON file processing.
 
 ## 3.6. JSON & Serialization
-
-Pelajari:
 
 - Marshal.
 - Unmarshal.
@@ -501,8 +464,6 @@ Pelajari:
 
 ## 3.7. Reflection
 
-Pelajari:
-
 - `reflect.Type`.
 - `reflect.Value`.
 - Struct field inspection.
@@ -510,29 +471,9 @@ Pelajari:
 - Dynamic values.
 - Reflection limitations.
 
-Tidak perlu terlalu sering menggunakan reflection. Pahami konsepnya dan kapan penggunaannya dibutuhkan.
-
 ### Project Fase 3
 
-Buat aplikasi **Product Catalog CLI** dengan:
-
-- Generic utility functions.
-- Interface abstraction.
-- JSON persistence.
-- CSV export.
-- File import.
-- Custom error types.
-- Package separation.
-
-**Target kelulusan:**
-
-- [ ] Memahami interface dan implicit implementation.
-- [ ] Memahami generics.
-- [ ] Dapat mengorganisasi package.
-- [ ] Mampu menggunakan standard library.
-- [ ] Mampu membaca dan menulis JSON.
-- [ ] Mampu melakukan file processing.
-- [ ] Memahami reflection.
+Product Catalog CLI dengan generic utility functions, interface abstraction, JSON persistence, CSV export, dan package separation.
 
 ---
 
@@ -540,11 +481,7 @@ Buat aplikasi **Product Catalog CLI** dengan:
 
 **Durasi: Minggu 11–14**
 
-Salah satu alasan utama mempelajari Go adalah kemampuan menangani concurrency secara efisien.
-
 ## 4.1. Concurrency Fundamentals
-
-Pahami perbedaan:
 
 - Concurrency.
 - Parallelism.
@@ -555,25 +492,13 @@ Pahami perbedaan:
 
 ## 4.2. Goroutines
 
-Pelajari:
-
 - Goroutine declaration.
 - Goroutine lifecycle.
 - Goroutine scheduling.
 - Goroutine leaks.
 - Synchronization.
 
-Contoh:
-
-```go
-go func() {
-    fmt.Println("Running concurrently")
-}()
-```
-
 ## 4.3. Channels
-
-Pelajari:
 
 - Channel declaration.
 - Buffered channels.
@@ -586,8 +511,6 @@ Pelajari:
 
 ## 4.4. Synchronization
 
-Pelajari:
-
 - `sync.Mutex`.
 - `sync.RWMutex`.
 - `sync.WaitGroup`.
@@ -598,10 +521,8 @@ Pelajari:
 
 ## 4.5. Context
 
-Pelajari:
-
 - Context propagation.
-- Context cancellation.
+- Cancellation.
 - Timeout.
 - Deadline.
 - Context values.
@@ -609,8 +530,6 @@ Pelajari:
 - Graceful cancellation.
 
 ## 4.6. Concurrency Patterns
-
-Pelajari:
 
 - Worker pool.
 - Fan-out.
@@ -623,8 +542,6 @@ Pelajari:
 
 ## 4.7. Race Condition & Deadlock
 
-Pelajari:
-
 - Race conditions.
 - Data races.
 - Deadlocks.
@@ -633,15 +550,7 @@ Pelajari:
 - Race detector.
 - Lock contention.
 
-Gunakan:
-
-```bash
-go test -race ./...
-```
-
 ## 4.8. Go Memory Model
-
-Pelajari:
 
 - Stack dan heap.
 - Escape analysis.
@@ -653,27 +562,7 @@ Pelajari:
 
 ### Project Fase 4
 
-Buat aplikasi **Concurrent File Processor**.
-
-Fitur:
-
-- Membaca banyak file secara bersamaan.
-- Memproses data menggunakan worker pool.
-- Menghitung total data.
-- Menghasilkan laporan.
-- Menggunakan channels.
-- Menggunakan context cancellation.
-- Menghindari race conditions.
-
-**Target kelulusan:**
-
-- [ ] Memahami goroutines.
-- [ ] Memahami channels.
-- [ ] Mampu menggunakan mutex dan wait groups.
-- [ ] Mampu menggunakan context.
-- [ ] Mampu membangun worker pool.
-- [ ] Memahami race conditions dan deadlocks.
-- [ ] Mampu menggunakan race detector.
+Concurrent File Processor menggunakan worker pool, channels, dan context cancellation.
 
 ---
 
@@ -681,11 +570,7 @@ Fitur:
 
 **Durasi: Minggu 15–18**
 
-Fase ini sangat penting untuk membangun aplikasi berukuran menengah hingga besar.
-
 ## 5.1. Software Design Principles
-
-Pelajari:
 
 - SOLID.
 - DRY.
@@ -697,11 +582,7 @@ Pelajari:
 - Encapsulation.
 - Cohesion dan coupling.
 
-Jangan menerapkan SOLID secara mekanis. Sesuaikan dengan karakteristik Go.
-
 ## 5.2. Clean Architecture
-
-Pelajari:
 
 - Entities.
 - Use Cases.
@@ -712,8 +593,6 @@ Pelajari:
 - Ports and Adapters.
 
 ## 5.3. Domain-Driven Design
-
-Pelajari:
 
 - Domain.
 - Subdomain.
@@ -730,8 +609,6 @@ Pelajari:
 
 ## 5.4. Design Patterns
 
-Pelajari pola yang relevan:
-
 - Factory.
 - Strategy.
 - Adapter.
@@ -743,13 +620,8 @@ Pelajari pola yang relevan:
 - Functional Options.
 - Middleware.
 
-Pahami bahwa Go lebih mengutamakan composition daripada inheritance.
-
 ## 5.5. Project Structure
 
-Pelajari:
-
-- Standard Go project layout.
 - `cmd`.
 - `internal`.
 - `pkg`.
@@ -758,45 +630,7 @@ Pelajari:
 - Configuration management.
 - Dependency boundaries.
 
-Contoh struktur:
-
-```text
-application/
-├── cmd/
-│   └── api/
-│       └── main.go
-│
-├── internal/
-│   ├── domain/
-│   │   ├── product/
-│   │   ├── customer/
-│   │   └── sale/
-│   │
-│   ├── application/
-│   │   ├── product/
-│   │   ├── customer/
-│   │   └── sale/
-│   │
-│   ├── infrastructure/
-│   │   ├── database/
-│   │   ├── cache/
-│   │   └── logging/
-│   │
-│   └── interfaces/
-│       └── http/
-│           ├── handlers/
-│           ├── middleware/
-│           └── routes/
-│
-├── migrations/
-├── tests/
-├── go.mod
-└── go.sum
-```
-
 ## 5.6. Configuration Management
-
-Pelajari:
 
 - Environment variables.
 - Configuration struct.
@@ -807,30 +641,7 @@ Pelajari:
 
 ### Project Fase 5
 
-Buat **Modular Monolith POS Domain**.
-
-Implementasikan:
-
-- Product domain.
-- Customer domain.
-- Sale domain.
-- Inventory domain.
-- Repository interfaces.
-- Use cases.
-- Entities.
-- Value Objects.
-- Domain events.
-
-Belum perlu membuat HTTP API. Fokus pada domain dan application logic.
-
-**Target kelulusan:**
-
-- [ ] Memahami Clean Architecture.
-- [ ] Memahami DDD.
-- [ ] Mampu merancang domain.
-- [ ] Mampu mengelola dependency.
-- [ ] Mampu menentukan batas antar-package.
-- [ ] Mampu membuat modular monolith.
+Modular Monolith POS Domain dengan Product, Customer, Sale, dan Inventory domains.
 
 ---
 
@@ -839,8 +650,6 @@ Belum perlu membuat HTTP API. Fokus pada domain dan application logic.
 **Durasi: Minggu 19–22**
 
 ## 6.1. Database Fundamentals
-
-Pelajari:
 
 - Relational database.
 - Primary key.
@@ -855,12 +664,7 @@ Pelajari:
 
 ## 6.2. SQL
 
-Kuasai:
-
-- SELECT.
-- INSERT.
-- UPDATE.
-- DELETE.
+- SELECT, INSERT, UPDATE, DELETE.
 - JOIN.
 - GROUP BY.
 - HAVING.
@@ -871,8 +675,6 @@ Kuasai:
 - Index optimization.
 
 ## 6.3. Go Database Integration
-
-Pelajari:
 
 - `database/sql`.
 - Database drivers.
@@ -886,21 +688,13 @@ Pelajari:
 
 ## 6.4. Database Tools
 
-Pelajari:
-
 - `sqlc`.
 - `pgx`.
 - `goose`.
 - MySQL driver.
 - PostgreSQL driver.
 
-Pahami perbedaan ORM dan SQL-first approach.
-
-Jangan hanya mengandalkan ORM. Kemampuan menulis dan mengoptimalkan SQL tetap penting.
-
 ## 6.5. Database Advanced
-
-Pelajari:
 
 - Transaction isolation.
 - Optimistic locking.
@@ -914,14 +708,8 @@ Pelajari:
 
 ## 6.6. Redis
 
-Pelajari:
-
 - Redis data types.
-- Strings.
-- Hashes.
-- Lists.
-- Sets.
-- Sorted sets.
+- Strings, Hashes, Lists, Sets, Sorted Sets.
 - TTL.
 - Caching strategies.
 - Cache invalidation.
@@ -930,33 +718,7 @@ Pelajari:
 
 ### Project Fase 6
 
-Implementasikan database pada POS domain:
-
-- Product.
-- Customer.
-- Unit.
-- Sale.
-- Sale details.
-- Inventory movements.
-
-Persyaratan:
-
-- Database migration.
-- Repository implementation.
-- Transaction handling.
-- SQL optimization.
-- Unit testing repository.
-- Data consistency.
-
-**Target kelulusan:**
-
-- [ ] Mampu mengintegrasikan Go dengan MySQL.
-- [ ] Mampu menggunakan PostgreSQL.
-- [ ] Memahami database/sql.
-- [ ] Memahami transaction dan isolation.
-- [ ] Mampu menggunakan SQLC atau query builder.
-- [ ] Mampu menggunakan Redis.
-- [ ] Mampu melakukan query optimization.
+Implementasikan database pada POS domain: Product, Customer, Unit, Sale, Sale Details, dan Inventory Movements.
 
 ---
 
@@ -966,23 +728,18 @@ Persyaratan:
 
 ## 7.1. HTTP Fundamentals
 
-Pelajari:
-
 - HTTP protocol.
 - HTTP methods.
 - HTTP status codes.
 - Headers.
 - Cookies.
-- Request body.
-- Response body.
+- Request dan response body.
 - Content types.
 - CORS.
 - HTTPS.
 - HTTP caching.
 
 ## 7.2. Go HTTP Server
-
-Kuasai:
 
 - `net/http`.
 - HTTP Handler.
@@ -996,25 +753,15 @@ Kuasai:
 
 ## 7.3. Routing
 
-Pelajari:
-
 - Standard library routing.
 - Route parameters.
 - Route groups.
 - Middleware chains.
-- Route naming conventions.
-
-Framework routing yang dapat dipelajari:
-
 - Chi.
 - Gin.
 - Echo.
 
-Mulailah dari `net/http`, kemudian pelajari satu router pihak ketiga.
-
 ## 7.4. REST API Design
-
-Pelajari:
 
 - REST principles.
 - Resource naming.
@@ -1031,8 +778,6 @@ Pelajari:
 
 ## 7.5. Authentication & Authorization
 
-Pelajari:
-
 - Authentication.
 - Authorization.
 - Password hashing.
@@ -1048,8 +793,6 @@ Pelajari:
 
 ## 7.6. Middleware
 
-Buat middleware untuk:
-
 - Authentication.
 - Authorization.
 - Request logging.
@@ -1062,8 +805,6 @@ Buat middleware untuk:
 
 ## 7.7. API Documentation
 
-Pelajari:
-
 - OpenAPI.
 - Swagger UI.
 - API schema.
@@ -1073,40 +814,7 @@ Pelajari:
 
 ### Project Fase 7
 
-Bangun **POS REST API**.
-
-Modul:
-
-- Authentication.
-- User management.
-- Role dan permissions.
-- Product management.
-- Category management.
-- Customer management.
-- Sales transaction.
-- Inventory.
-- Reporting.
-
-Persyaratan:
-
-- RESTful API.
-- Request validation.
-- Consistent response format.
-- Authentication.
-- Authorization.
-- Pagination.
-- Filtering.
-- Database transactions.
-- API documentation.
-
-**Target kelulusan:**
-
-- [ ] Mampu membangun REST API menggunakan Go.
-- [ ] Mampu membuat middleware.
-- [ ] Mampu membuat authentication.
-- [ ] Mampu menerapkan RBAC.
-- [ ] Mampu membuat dokumentasi OpenAPI.
-- [ ] Mampu menangani request dan response secara konsisten.
+POS REST API dengan Authentication, User Management, Product, Customer, Sales, Inventory, dan Reporting.
 
 ---
 
@@ -1115,8 +823,6 @@ Persyaratan:
 **Durasi: Minggu 29–34**
 
 ## 8.1. Asynchronous Processing
-
-Pelajari:
 
 - Background workers.
 - Job queues.
@@ -1129,39 +835,26 @@ Pelajari:
 
 ## 8.2. Message Brokers
 
-Pelajari konsep:
-
 - Message queues.
 - Pub/Sub.
 - Event-driven architecture.
-- Message delivery guarantees.
+- Delivery guarantees.
 - Consumer groups.
 - Message acknowledgment.
-
-Teknologi:
-
 - RabbitMQ.
 - Apache Kafka.
 
-Tidak harus mempelajari keduanya sekaligus. Mulai dengan RabbitMQ, kemudian pelajari Kafka jika kebutuhan project mengarah ke event streaming.
-
 ## 8.3. gRPC
-
-Pelajari:
 
 - Protocol Buffers.
 - Service definitions.
 - RPC methods.
 - Unary RPC.
-- Server streaming.
-- Client streaming.
-- Bidirectional streaming.
+- Streaming.
 - Interceptors.
-- gRPC error handling.
+- Error handling.
 
 ## 8.4. WebSocket & Realtime
-
-Pelajari:
 
 - WebSocket protocol.
 - Connection management.
@@ -1170,11 +863,8 @@ Pelajari:
 - Broadcasting.
 - Room management.
 - Concurrent connections.
-- Realtime event delivery.
 
 ## 8.5. Microservices
-
-Pelajari:
 
 - Monolith vs modular monolith.
 - Microservices architecture.
@@ -1185,14 +875,9 @@ Pelajari:
 - Distributed transactions.
 - Saga pattern.
 - Circuit breaker.
-- Retry dan timeout.
 - Eventual consistency.
 
-Pahami bahwa microservices bukan selalu solusi terbaik. Mulai dari modular monolith dan pisahkan service jika ada alasan arsitektural yang jelas.
-
 ## 8.6. Performance Engineering
-
-Pelajari:
 
 - CPU profiling.
 - Memory profiling.
@@ -1207,25 +892,7 @@ Pelajari:
 
 ### Project Fase 8
 
-Kembangkan POS Backend dengan:
-
-- Background job untuk laporan.
-- Queue untuk notifikasi.
-- WebSocket untuk realtime sales updates.
-- Redis caching.
-- RabbitMQ untuk asynchronous messaging.
-- gRPC untuk komunikasi antarservice.
-- Performance monitoring.
-
-**Target kelulusan:**
-
-- [ ] Mampu membangun background workers.
-- [ ] Mampu mengintegrasikan message broker.
-- [ ] Memahami gRPC.
-- [ ] Mampu membuat WebSocket server.
-- [ ] Memahami event-driven architecture.
-- [ ] Memahami microservices.
-- [ ] Mampu melakukan performance profiling.
+Kembangkan POS Backend dengan Background Jobs, Redis, RabbitMQ, WebSocket, dan gRPC.
 
 ---
 
@@ -1235,19 +902,14 @@ Kembangkan POS Backend dengan:
 
 ## 9.1. Unit Testing
 
-Pelajari:
-
 - `testing` package.
 - Test functions.
 - Table-driven tests.
 - Subtests.
 - Test helpers.
-- Assertions.
 - Test coverage.
 
 ## 9.2. Mocking
-
-Pelajari:
 
 - Interface-based mocking.
 - Test doubles.
@@ -1257,8 +919,6 @@ Pelajari:
 
 ## 9.3. Integration Testing
 
-Pelajari:
-
 - Database integration tests.
 - HTTP integration tests.
 - External dependency testing.
@@ -1266,8 +926,6 @@ Pelajari:
 - Test fixtures.
 
 ## 9.4. Advanced Testing
-
-Pelajari:
 
 - Benchmark tests.
 - Fuzz testing.
@@ -1278,8 +936,6 @@ Pelajari:
 
 ## 9.5. Code Quality
 
-Kuasai:
-
 - `gofmt`.
 - `go vet`.
 - `staticcheck`.
@@ -1289,26 +945,7 @@ Kuasai:
 
 ### Project Fase 9
 
-Buat testing suite untuk seluruh POS Backend.
-
-Target:
-
-- Domain unit tests.
-- Application use case tests.
-- Repository integration tests.
-- HTTP handler tests.
-- Authentication tests.
-- Concurrency tests.
-- Benchmark tests.
-
-**Target kelulusan:**
-
-- [ ] Mampu membuat unit tests.
-- [ ] Mampu membuat integration tests.
-- [ ] Memahami mocking.
-- [ ] Mampu melakukan benchmarking.
-- [ ] Mampu menggunakan race detector.
-- [ ] Mampu menerapkan static analysis.
+Testing suite untuk seluruh POS Backend.
 
 ---
 
@@ -1317,8 +954,6 @@ Target:
 **Durasi: Minggu 38–40**
 
 ## 10.1. Linux Fundamentals
-
-Pelajari:
 
 - Linux filesystem.
 - File permissions.
@@ -1332,8 +967,6 @@ Pelajari:
 
 ## 10.2. Docker
 
-Pelajari:
-
 - Docker images.
 - Containers.
 - Dockerfile.
@@ -1345,8 +978,6 @@ Pelajari:
 
 ## 10.3. CI/CD
 
-Pelajari:
-
 - Git workflows.
 - GitHub Actions.
 - Automated tests.
@@ -1357,8 +988,6 @@ Pelajari:
 
 ## 10.4. Reverse Proxy
 
-Pelajari:
-
 - Nginx.
 - Reverse proxy.
 - TLS/SSL.
@@ -1367,8 +996,6 @@ Pelajari:
 - Upstream configuration.
 
 ## 10.5. Observability
-
-Pelajari:
 
 - Structured logging.
 - Metrics.
@@ -1382,8 +1009,6 @@ Pelajari:
 
 ## 10.6. Production Security
 
-Pelajari:
-
 - Secrets management.
 - TLS.
 - Input validation.
@@ -1392,34 +1017,10 @@ Pelajari:
 - Authentication security.
 - Authorization security.
 - Dependency vulnerability scanning.
-- Secure configuration.
 
 ### Project Fase 10
 
-Deploy POS Backend ke Linux VPS.
-
-Persyaratan:
-
-- Dockerized application.
-- MySQL atau PostgreSQL.
-- Redis.
-- Nginx.
-- HTTPS.
-- CI/CD.
-- Automated testing.
-- Centralized logging.
-- Monitoring.
-- Database backup.
-
-**Target kelulusan:**
-
-- [ ] Mampu melakukan deployment Go.
-- [ ] Mampu menggunakan Docker.
-- [ ] Mampu mengonfigurasi Nginx.
-- [ ] Mampu mengatur CI/CD.
-- [ ] Mampu menerapkan HTTPS.
-- [ ] Mampu melakukan monitoring.
-- [ ] Mampu mengelola aplikasi production.
+Deploy POS Backend ke Linux VPS menggunakan Docker, Nginx, HTTPS, CI/CD, logging, monitoring, dan database backup.
 
 ---
 
@@ -1427,11 +1028,7 @@ Persyaratan:
 
 **Durasi: Minggu 41–46**
 
-Pada tahap ini, gunakan seluruh kemampuan yang sudah dipelajari.
-
 ## 11.1. React Integration
-
-Pelajari:
 
 - REST API integration.
 - Fetch API.
@@ -1447,8 +1044,6 @@ Pelajari:
 
 ## 11.2. Flutter Integration
 
-Pelajari:
-
 - HTTP client.
 - Dio.
 - REST API integration.
@@ -1463,8 +1058,6 @@ Pelajari:
 
 ## 11.3. API Contract
 
-Pelajari:
-
 - OpenAPI specification.
 - API schema.
 - Request DTO.
@@ -1475,74 +1068,19 @@ Pelajari:
 
 ## 11.4. Authentication Across Platforms
 
-Rancang satu authentication system yang dapat digunakan oleh:
-
-- React Web.
-- Flutter Android.
-- Flutter iOS.
-- Go Backend.
-
-Pahami perbedaan penggunaan cookie-based sessions dan token-based authentication.
+Integrasikan authentication untuk React Web, Flutter Android, Flutter iOS, dan Go Backend.
 
 ## 11.5. Realtime Integration
 
-Implementasikan:
-
 - Realtime sales updates.
 - Inventory updates.
-- Notification.
+- Notifications.
 - User activity.
 - WebSocket connection management.
 
 ### Project Fase 11
 
-Bangun **Fullstack POS Application**.
-
-Arsitektur:
-
-```text
-pos-system/
-│
-├── backend/
-│   └── Go
-│
-├── frontend/
-│   └── React + TypeScript
-│
-├── mobile/
-│   └── Flutter + Dart
-│
-├── infrastructure/
-│   ├── docker/
-│   └── nginx/
-│
-└── documentation/
-    └── openapi/
-```
-
-Fitur aplikasi:
-
-1. Authentication.
-2. User management.
-3. Role dan permissions.
-4. Product management.
-5. Category management.
-6. Customer management.
-7. Inventory management.
-8. Sales transaction.
-9. Payment management.
-10. Reporting.
-11. Realtime notifications.
-12. Activity logs.
-
-**Target kelulusan:**
-
-- [ ] Go API dapat digunakan React.
-- [ ] Go API dapat digunakan Flutter.
-- [ ] Authentication berjalan di kedua platform.
-- [ ] API contract terdokumentasi.
-- [ ] Realtime notification berjalan.
-- [ ] Aplikasi dapat digunakan melalui deployment production.
+Fullstack POS Application menggunakan Go, React, Flutter, dan relational database.
 
 ---
 
@@ -1550,11 +1088,7 @@ Fitur aplikasi:
 
 **Durasi: Minggu 47–52**
 
-Fase terakhir bertujuan meningkatkan kemampuan dari sekadar backend developer menjadi software engineer yang mampu merancang dan mengembangkan sistem secara menyeluruh.
-
 ## 12.1. Advanced Go Topics
-
-Pelajari:
 
 - Go runtime internals.
 - Scheduler.
@@ -1564,15 +1098,10 @@ Pelajari:
 - Advanced profiling.
 - Assembly fundamentals.
 - CGO.
-- Foreign Function Interface.
 - Cross compilation.
 - Go WebAssembly.
 
-Tidak semua topik harus dikuasai secara mendalam. Prioritaskan sesuai kebutuhan project.
-
 ## 12.2. Advanced Architecture
-
-Pelajari:
 
 - Distributed systems.
 - Event-driven architecture.
@@ -1587,8 +1116,6 @@ Pelajari:
 
 ## 12.3. Advanced Networking
 
-Pelajari:
-
 - TCP/IP.
 - UDP.
 - DNS.
@@ -1600,12 +1127,10 @@ Pelajari:
 
 ## 12.4. Professional Engineering
 
-Pelajari:
-
 - Technical documentation.
 - Code review.
 - Design review.
-- Architecture decision records (ADR).
+- Architecture Decision Records (ADR).
 - Technical debt management.
 - Refactoring.
 - Performance optimization.
@@ -1613,55 +1138,21 @@ Pelajari:
 
 ## 12.5. Framework Exploration
 
-Setelah memahami Go fundamental dan backend engineering, eksplorasi framework berikut:
+- Gin.
+- Echo.
+- Chi.
+- Fiber.
+- Laravel Go.
 
-| Framework  | Fokus                                |
-| ---------- | ------------------------------------ |
-| Laravel Go | Laravel-style full-stack development |
-| Gin        | HTTP API development                 |
-| Echo       | Web application                      |
-| Chi        | Lightweight HTTP routing             |
-| Fiber      | Express-style web development        |
-
-Jangan mempelajari semuanya sekaligus. Pilih berdasarkan kebutuhan aplikasi.
+Pelajari framework setelah memahami Go fundamental dan backend engineering. Periksa dokumentasi dan status rilis sebelum menggunakannya untuk aplikasi production.
 
 ### Project Akhir
 
-Bangun sebuah aplikasi bisnis production-ready dengan arsitektur yang dapat dikembangkan dalam jangka panjang.
-
-Persyaratan:
-
-- Go Backend.
-- React Web.
-- Flutter Mobile.
-- Relational Database.
-- Redis.
-- Background Workers.
-- Message Broker.
-- REST API.
-- WebSocket.
-- Authentication dan Authorization.
-- Automated Testing.
-- Docker.
-- CI/CD.
-- Monitoring.
-- Production Deployment.
-
-**Target kelulusan:**
-
-- [ ] Mampu merancang arsitektur aplikasi.
-- [ ] Mampu menentukan teknologi sesuai kebutuhan.
-- [ ] Mampu membangun backend berskala menengah hingga besar.
-- [ ] Mampu mengoptimalkan aplikasi.
-- [ ] Mampu menangani production issues.
-- [ ] Mampu melakukan code review.
-- [ ] Mampu membuat dokumentasi teknis.
+Bangun aplikasi bisnis production-ready dengan Go Backend, React Web, Flutter Mobile, relational database, Redis, background workers, messaging, REST API, WebSocket, automated testing, Docker, CI/CD, monitoring, dan production deployment.
 
 ---
 
-# 3. Rekomendasi Teknologi yang Perlu Dikuasai
-
-Berikut daftar teknologi yang menjadi target penguasaan selama roadmap.
+# 3. Rekomendasi Teknologi
 
 | Kategori          | Teknologi               | Prioritas |
 | ----------------- | ----------------------- | --------- |
@@ -1691,8 +1182,6 @@ Berikut daftar teknologi yang menjadi target penguasaan selama roadmap.
 ---
 
 # 4. Referensi Belajar Resmi
-
-Utamakan dokumentasi resmi dan praktik langsung.
 
 ## Go Fundamentals
 
@@ -1727,18 +1216,9 @@ Utamakan dokumentasi resmi dan praktik langsung.
 4. [Docker Documentation](https://docs.docker.com/)
 5. [OpenTelemetry Documentation](https://opentelemetry.io/docs/)
 
-## Laravel Go
-
-1. [Laravel Go](https://laravel.com/go)
-2. [Laravel Official Blog](https://laravel.com/blog)
-
-Catatan: Pelajari Laravel Go setelah memahami Go fundamental. Periksa dokumentasi dan status rilis framework sebelum menggunakannya untuk aplikasi production.
-
 ---
 
-# 5. Metode Belajar yang Direkomendasikan
-
-Jangan hanya membaca dokumentasi atau menonton tutorial. Gunakan komposisi berikut:
+# 5. Metode Belajar
 
 | Aktivitas           | Alokasi |
 | ------------------- | ------: |
@@ -1746,20 +1226,6 @@ Jangan hanya membaca dokumentasi atau menonton tutorial. Gunakan komposisi berik
 | Memahami konsep     |     20% |
 | Coding dan latihan  |     40% |
 | Membangun project   |     20% |
-
-## Jadwal Mingguan
-
-Contoh jadwal belajar 10 jam per minggu:
-
-| Hari   | Aktivitas              | Durasi |
-| ------ | ---------------------- | -----: |
-| Senin  | Membaca dokumentasi    |  1 jam |
-| Selasa | Mempelajari konsep     |  1 jam |
-| Rabu   | Coding exercises       |  2 jam |
-| Kamis  | Coding exercises       |  1 jam |
-| Jumat  | Review dan refactoring |  1 jam |
-| Sabtu  | Project development    |  3 jam |
-| Minggu | Evaluasi dan istirahat |  1 jam |
 
 ## Aturan Belajar
 
@@ -1774,11 +1240,25 @@ Contoh jadwal belajar 10 jam per minggu:
 9. Lakukan refactoring setelah project selesai.
 10. Jangan berpindah framework sebelum memahami fundamental.
 
+## Alur Belajar Setiap Submateri
+
+Gunakan alur berikut untuk setiap materi:
+
+1. Penjelasan konsep.
+2. Sintaks dan contoh kode.
+3. Penjelasan cara kerja kode.
+4. Perbandingan dengan PHP jika relevan.
+5. Latihan mandiri.
+6. Review dan koreksi kode.
+7. Evaluasi pemahaman.
+8. Tandai materi sebagai selesai.
+9. Lanjut ke materi berikutnya.
+
+**Aturan:** Jangan melanjutkan ke submateri berikutnya sebelum latihan materi saat ini selesai direview.
+
 ---
 
 # 6. Checklist Evaluasi Kompetensi
-
-Gunakan checklist berikut untuk mengevaluasi kemampuan setelah menyelesaikan roadmap.
 
 ## Beginner
 
@@ -1835,19 +1315,15 @@ Gunakan checklist berikut untuk mengevaluasi kemampuan setelah menyelesaikan roa
 
 # 7. Strategi Setelah Menguasai Go
 
-Setelah menyelesaikan roadmap, pertahankan fokus pada Go dan ekosistemnya.
-
-Saya merekomendasikan arah pengembangan berikut:
-
-| Bidang              | Target                              |
-| ------------------- | ----------------------------------- |
-| Backend Engineering | Advanced Go Backend                 |
-| Architecture        | Clean Architecture & DDD            |
-| Fullstack           | Go + React + Flutter                |
-| Infrastructure      | Docker, Linux, CI/CD                |
-| Distributed Systems | Messaging dan Microservices         |
-| Performance         | Profiling dan Optimization          |
-| Framework           | Laravel Go dan framework Go lainnya |
+| Bidang              | Target                        |
+| ------------------- | ----------------------------- |
+| Backend Engineering | Advanced Go Backend           |
+| Architecture        | Clean Architecture & DDD      |
+| Fullstack           | Go + React + Flutter          |
+| Infrastructure      | Docker, Linux, CI/CD          |
+| Distributed Systems | Messaging dan Microservices   |
+| Performance         | Profiling dan Optimization    |
+| Framework           | Framework Go sesuai kebutuhan |
 
 Tidak perlu terburu-buru mempelajari bahasa pemrograman baru. Lebih baik memiliki satu bahasa yang benar-benar dikuasai daripada banyak bahasa yang hanya dipahami di permukaan.
 
@@ -1855,9 +1331,9 @@ Tidak perlu terburu-buru mempelajari bahasa pemrograman baru. Lebih baik memilik
 
 # 8. Target Akhir
 
-Pada akhir 12 bulan, targetnya bukan sekadar mampu menulis program Go.
+Pada akhir roadmap, targetnya bukan sekadar mampu menulis program Go.
 
-Anda harus sudah mampu:
+Anda harus mampu:
 
 1. Merancang software architecture.
 2. Mengembangkan backend dari awal.

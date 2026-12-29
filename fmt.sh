@@ -8,3 +8,4 @@ gofmt -w operator_aritmatika.go
 gofmt -w variable.go
 gofmt -w looping.go
 gofmt -w array.go
+gofmt -w slices.go
