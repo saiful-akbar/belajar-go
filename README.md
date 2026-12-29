@@ -1,8 +1,8 @@
 # Belajar Pemrograman Go
 
-# ROADMAP BELAJAR GO (GOLANG)
+# Roadmap Belajar GO (GOLANG)
 
-**Dari Pemula hingga Mahir — Go Backend & Fullstack Engineering**
+**Dari Pemula hingga Mahir - Go Backend & Fullstack Engineering**
 
 **Target:** Beginner → Intermediate → Advanced → Production-Ready  
 **Durasi:** 12 Bulan  
@@ -20,11 +20,11 @@ Bagian ini merupakan ringkasan posisi belajar saat ini. Perbarui setiap kali men
 
 | Informasi           | Status                                      |
 | ------------------- | ------------------------------------------- |
-| Fase aktif          | Fase 2 — Go Language Fundamentals           |
-| Materi aktif        | 2.5 — Arrays, Slices & Maps                 |
-| Submateri aktif     | 6.2.3 — Mengakses dan Mengubah Elemen Slice |
+| Fase aktif          | Fase 2 - Go Language Fundamentals           |
+| Materi aktif        | 2.5 - Arrays, Slices & Maps                 |
+| Submateri aktif     | 6.2.3 - Mengakses dan Mengubah Elemen Slice |
 | Status              | SEDANG DIPELAJARI                           |
-| Materi berikutnya   | 6.2.4 — Menghapus Elemen Slice              |
+| Materi berikutnya   | 6.2.4 - Menghapus Elemen Slice              |
 | Project aktif       | Inventory Management CLI                    |
 | Bahasa pembelajaran | Go                                          |
 
@@ -86,7 +86,7 @@ Total: sekitar 52 minggu.
 
 ---
 
-# FASE 1 — Programming Fundamentals & Go Environment
+# FASE 1 - Programming Fundamentals & Go Environment
 
 **Durasi: Minggu 1–2**
 
@@ -158,7 +158,7 @@ Aplikasi CLI sederhana:
 
 ---
 
-# FASE 2 — Go Language Fundamentals
+# FASE 2 - Go Language Fundamentals
 
 **Durasi: Minggu 3–6**
 
@@ -202,7 +202,7 @@ Aplikasi CLI sederhana:
 - `range`.
 - `break`.
 - `continue`.
-- `goto` — cukup memahami penggunaannya.
+- `goto` - cukup memahami penggunaannya.
 
 ## 2.5. Arrays, Slices & Maps
 
@@ -219,7 +219,7 @@ Aplikasi CLI sederhana:
 
 ### 2.5.2. Slices
 
-**A. Dasar-dasar Slice**
+#### 2.5.2.1. Dasar-dasar Slice
 
 - Slice declaration.
 - Slice initialization.
@@ -232,7 +232,7 @@ Aplikasi CLI sederhana:
 - Slice descriptor.
 - Underlying array.
 
-**B. Menambahkan Elemen dengan `append()`**
+#### 2.5.2.2. Menambahkan Elemen dengan `append()`
 
 - Basic `append()`.
 - Menambahkan satu elemen.
@@ -244,7 +244,7 @@ Aplikasi CLI sederhana:
 - Underlying array allocation.
 - Slice aliasing.
 
-**C. Mengakses dan Mengubah Elemen Slice**
+#### 2.5.2.3. Mengakses dan Mengubah Elemen Slice
 
 - Mengakses elemen menggunakan index.
 - Mengubah nilai elemen.
@@ -255,7 +255,7 @@ Aplikasi CLI sederhana:
 - Index dan `len()`.
 - Memahami `index out of range`.
 
-**D. Menghapus Elemen Slice**
+#### 2.5.2.4. Menghapus Elemen Slice
 
 - Menghapus elemen berdasarkan index.
 - Menggabungkan bagian Slice.
@@ -264,7 +264,7 @@ Aplikasi CLI sederhana:
 - Memahami perubahan length.
 - Memahami efek terhadap underlying array.
 
-**E. Menyalin Slice dengan `copy()`**
+#### 2.5.2.5. Menyalin Slice dengan `copy()`
 
 - Fungsi `copy()`.
 - Menyalin Slice.
@@ -272,7 +272,7 @@ Aplikasi CLI sederhana:
 - Memahami independensi data.
 - Shallow copy.
 
-**F. Slice Expression**
+#### 2.5.2.6. Slice Expression
 
 - `slice[low:high]`.
 - Menentukan batas index.
@@ -281,7 +281,7 @@ Aplikasi CLI sederhana:
 - Berbagi underlying array.
 - Pengaruh perubahan elemen terhadap Slice lain.
 
-**G. Praktik Slice — POS & Inventory**
+#### 2.5.2.7. Praktik Slice - POS & Inventory
 
 - Daftar produk.
 - Daftar harga.
@@ -382,7 +382,7 @@ Aplikasi CLI Inventory Management dengan penyimpanan sementara menggunakan Slice
 
 ---
 
-# FASE 3 — Intermediate Go
+# FASE 3 - Intermediate Go
 
 **Durasi: Minggu 7–10**
 
@@ -477,7 +477,7 @@ Product Catalog CLI dengan generic utility functions, interface abstraction, JSO
 
 ---
 
-# FASE 4 — Advanced Go & Concurrency
+# FASE 4 - Advanced Go & Concurrency
 
 **Durasi: Minggu 11–14**
 
@@ -566,7 +566,7 @@ Concurrent File Processor menggunakan worker pool, channels, dan context cancell
 
 ---
 
-# FASE 5 — Software Engineering & Architecture
+# FASE 5 - Software Engineering & Architecture
 
 **Durasi: Minggu 15–18**
 
@@ -645,7 +645,7 @@ Modular Monolith POS Domain dengan Product, Customer, Sale, dan Inventory domain
 
 ---
 
-# FASE 6 — Database Engineering
+# FASE 6 - Database Engineering
 
 **Durasi: Minggu 19–22**
 
@@ -722,7 +722,7 @@ Implementasikan database pada POS domain: Product, Customer, Unit, Sale, Sale De
 
 ---
 
-# FASE 7 — Backend Development & REST API
+# FASE 7 - Backend Development & REST API
 
 **Durasi: Minggu 23–28**
 
@@ -818,7 +818,7 @@ POS REST API dengan Authentication, User Management, Product, Customer, Sales, I
 
 ---
 
-# FASE 8 — Advanced Backend Engineering
+# FASE 8 - Advanced Backend Engineering
 
 **Durasi: Minggu 29–34**
 
@@ -896,7 +896,7 @@ Kembangkan POS Backend dengan Background Jobs, Redis, RabbitMQ, WebSocket, dan g
 
 ---
 
-# FASE 9 — Testing & Quality Engineering
+# FASE 9 - Testing & Quality Engineering
 
 **Durasi: Minggu 35–37**
 
@@ -949,7 +949,7 @@ Testing suite untuk seluruh POS Backend.
 
 ---
 
-# FASE 10 — DevOps & Production Deployment
+# FASE 10 - DevOps & Production Deployment
 
 **Durasi: Minggu 38–40**
 
@@ -1024,7 +1024,7 @@ Deploy POS Backend ke Linux VPS menggunakan Docker, Nginx, HTTPS, CI/CD, logging
 
 ---
 
-# FASE 11 — Fullstack Integration
+# FASE 11 - Fullstack Integration
 
 **Durasi: Minggu 41–46**
 
@@ -1084,7 +1084,7 @@ Fullstack POS Application menggunakan Go, React, Flutter, dan relational databas
 
 ---
 
-# FASE 12 — Advanced Projects & Professional Skills
+# FASE 12 - Advanced Projects & Professional Skills
 
 **Durasi: Minggu 47–52**
 
