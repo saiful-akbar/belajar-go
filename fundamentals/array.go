@@ -1,4 +1,4 @@
-package main
+package fundamentals
 
 import "fmt"
 
@@ -140,7 +140,7 @@ func latihan4() {
 	fmt.Println("Grand Total:", grandTotal)
 }
 
-func array() {
+func Array() {
 	latihan1()
 	latihan2()
 	latihan3()

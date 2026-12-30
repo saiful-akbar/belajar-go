@@ -1,8 +1,8 @@
-package main
+package fundamentals
 
 import "fmt"
 
-func slices() {
+func Slices() {
 
 	// Latihan 1 — Deklarasi Slice
 	productNames := []string{

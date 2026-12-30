@@ -48,11 +48,11 @@
 	Petunjuk: Kerjakan dalam satu file main.go, lalu kirimkan kode lengkapnya. Tidak perlu menyalin contoh kode saya secara persis. Tujuannya adalah melatih kemampuan menyusun logika sendiri.
 */
 
-package main
+package fundamentals
 
 import "fmt"
 
-func controlFlow() {
+func ControlFlow() {
 	productPrice := 200000
 	quantity := 4
 	stock := 10

@@ -16,11 +16,11 @@
 // Grand Total: 450000
 // Payment Status: true
 
-package main
+package fundamentals
 
 import "fmt"
 
-func belajarVariabel() {
+func Variabel() {
 	const appName string = "POS System"
 
 	customer, invoice, totalProducts, paymentStatus := "Saiful", "INV2612-00001", 3, true

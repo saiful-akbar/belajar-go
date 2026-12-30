@@ -1,8 +1,8 @@
-package main
+package fundamentals
 
 import "fmt"
 
-func sliceAppend() {
+func SliceAppend() {
 
 	/*
 		Latihan 1 — Menambahkan satu produk

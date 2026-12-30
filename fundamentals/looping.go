@@ -1,8 +1,8 @@
-package main
+package fundamentals
 
 import "fmt"
 
-func looping() {
+func Looping() {
 	// Latihan 1 — Basic For
 	// Buat perulangan untuk menampilkan angka 1 sampai 10.
 

@@ -1,11 +1,17 @@
 package main
 
+import (
+	"belajar-go/fundamentals"
+)
+
 func main() {
-	// belajarVariabel()
-	// operatorAritmatika()
-	// controlFlow()
-	// looping()
-	// array()
-	// slices()
-	sliceAppend()
+	// fundamentals.Variabel()
+	// fundamentals.OperatorAritmatika()
+	// fundamentals.ControlFlow()
+	// fundamentals.Looping()
+	// fundamentals.Array()
+	// fundamentals.Slices()
+	// fundamentals.SliceAppend()
+	// fundamentals.SliceAccessAndUpdate()
+	fundamentals.SliceRemove()
 }

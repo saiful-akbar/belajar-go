@@ -33,11 +33,11 @@
 	Remaining Stock: 6
 */
 
-package main
+package fundamentals
 
 import "fmt"
 
-func operatorAritmatika() {
+func OperatorAritmatika() {
 	productPrice := 200000
 	quantity := 4
 	stock := 10
